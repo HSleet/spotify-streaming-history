@@ -1,0 +1,17 @@
+# Spotify Streaming Pipeline Configuration
+
+# Directory containing raw Spotify JSON export files
+# Default: ~/spotify_data
+input_dir: ~/my_spotify_data.zip
+
+# Output directory for pipeline data (Bronze, Silver, Gold layers)
+# Default: data/
+output_dir: data
+
+# Processing configuration
+# Minutes of inactivity to split listening sessions
+session_inactivity_minutes: 30
+
+# Milliseconds threshold for skipped tracks
+# Tracks with ms_played < this value are considered skipped
+skip_threshold_ms: 15000

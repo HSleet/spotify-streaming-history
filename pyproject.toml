@@ -1,0 +1,42 @@
+[tool.poetry]
+name = "spotify-streaming-pipeline"
+version = "0.1.0"
+description = "ETL pipeline for Spotify streaming history analysis with DuckDB and Streamlit"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+packages = [{include = "spotify_streaming_pipeline", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+polars = "*"
+duckdb = "*"
+typer = "*"
+pydantic = "*"
+pyyaml = "*"
+streamlit = "*"
+
+
+[tool.poetry.group.dev.dependencies]
+pytest = "*"
+pytest-cov = "*"
+black = "*"
+ruff = "*"
+
+[tool.poetry.scripts]
+spotify-streaming-pipeline = "spotify_streaming_pipeline.cli:app"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=src/spotify_streaming_pipeline --cov-report=term-missing"
+
+[tool.black]
+line-length = 100
+target-version = ["py39"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
