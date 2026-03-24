@@ -14,19 +14,23 @@ A modern, production-grade ETL pipeline for processing your personal Spotify str
 
 ## Installation
 
-Install from PyPI (or build locally):
+### From PyPI
 
 ```bash
 pip install spotify-streaming-pipeline
 ```
 
-Or install development version:
+### From source (development)
+
+Clone the repository, then install dependencies with [Poetry](https://python-poetry.org/docs/#installation):
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/yourusername/spotify-streaming-pipeline.git
 cd spotify-streaming-pipeline
 poetry install
 ```
+
+Use `poetry shell` or prefix CLI commands with `poetry run` (for example, `poetry run spotify-streaming-pipeline run --help`).
 
 ## Quick Start
 
